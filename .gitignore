@@ -1,0 +1,37 @@
+# Simulation outputs
+sim/
+*.vcd
+*.fst
+*.wlf
+
+# Build artifacts
+build/
+*.o
+*.elf
+*.bin
+*.hex
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ORFS outputs
+asic/results/
+asic/reports/
+asic/logs/
+asic/objects/
+
+# FPGA outputs
+fpga/db/
+fpga/incremental_db/
+fpga/output_files/
+fpga/*.rpt
+fpga/*.smsg
+fpga/*.summary
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
