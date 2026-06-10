@@ -21,6 +21,16 @@ regfile:
 	    $(CURDIR)/tb/regfile_tb.cpp
 	./sim/obj_regfile/Vregfile
 
+.PHONY: alu
+alu:
+	verilator --cc --exe --build --trace \
+	    --top-module alu \
+	    -Mdir sim/obj_alu \
+	    -CFLAGS "-I$(CURDIR)/tb" \
+	    $(CURDIR)/rtl/alu.sv \
+	    $(CURDIR)/tb/alu_tb.cpp
+	./sim/obj_alu/Valu
+
 # Clean simulation artifacts
 .PHONY: clean
 clean:
